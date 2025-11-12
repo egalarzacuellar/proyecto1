@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8"> <!-- Establece la codificación de caracteres a UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Configuración de la vista para dispositivos móviles -->
+    <title>Sistema de Login y Registro</title> <!-- Título de la página -->
+    <link rel="stylesheet" href="login.css"> <!-- Enlace al archivo CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+</head>
+<body>
+    <!-- Contenedor principal del formulario de login -->
+    <div class="container">
+        <!-- Logo -->
+        <div class="logo-container">
+            <img src="../images/logo.png" alt="Logo" class="logo">
+        </div>
+        
+        <!-- Formulario de inicio de sesión, visible por defecto -->
+        <div class="form-section active" id="loginForm">
+            <h2>Iniciar Sesión</h2> <!-- Título del formulario -->
+            <input type="text" id="emailLogin" placeholder="Correo Electrónico" required> <!-- Campo para el correo -->
+            <input type="password" id="passwordLogin" placeholder="Contraseña" required> <!-- Campo para la contraseña -->
+            <button type="button" onclick="login()">Entrar</button> <!-- Botón para iniciar sesión -->
+        </div>
+        
+        <!-- Formulario de registro, inicialmente oculto -->
+        <div class="form-section" id="registerForm">
+            <h2>Registrarse</h2> <!-- Título del formulario -->
+            <input type="text" id="nameRegister" placeholder="Nombre" required> <!-- Campo para el nombre -->
+            <input type="text" id="emailRegister" placeholder="Correo Electrónico" required> <!-- Campo para el correo -->
+            <input type="password" id="passwordRegister" placeholder="Contraseña" required> <!-- Campo para la contraseña -->
+            <input type="password" id="confirmPasswordRegister" placeholder="Repetir Contraseña" required> <!-- Campo para repetir la contraseña -->
+            <button type="button" onclick="register()">Registrarse</button> <!-- Botón para registrarse -->
+            <button type="button" onclick="showLoginForm()">Regresar</button> <!-- Botón para regresar al formulario de login -->
+        </div>
+
+        <!-- Enlace para cambiar entre formularios -->
+        <div id="registerLink">
+            <h2>¿Aún no tienes una cuenta?</h2>
+            <button type="button" onclick="showRegisterForm()">Regístrarse</button> <!-- Botón para ir al formulario de registro -->
+        </div>
+    </div>
+
+    <script src="login.js"></script> <!-- Enlace al archivo JavaScript -->
+</body>
+</html>

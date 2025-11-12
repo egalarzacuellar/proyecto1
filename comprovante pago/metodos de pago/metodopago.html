@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8"> <!-- Definición del conjunto de caracteres -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Permite que la página sea responsiva -->
+    <title>Metodos De Pago</title> <!-- Título de la página que aparece en la pestaña del navegador -->
+
+    <style>
+        /* Estilos para el cuerpo de la página */
+        body {
+            font-family: sans-serif; /* Fuente sans-serif para todo el contenido */
+            display: flex; /* Utiliza Flexbox para organizar los elementos */
+            flex-wrap: wrap; /* Permite que los elementos se acomoden en múltiples filas si es necesario */
+            justify-content: center; /* Centra los elementos horizontalmente */
+            align-items: center; /* Centra los elementos verticalmente */
+            min-height: 100vh; /* Asegura que la altura mínima sea la altura de la ventana del navegador */
+            background-color: #f4f4f4; /* Color de fondo gris claro */
+        }
+
+        /* Contenedor que envuelve los métodos de pago */
+        .container {
+            display: flex; /* Utiliza Flexbox para organizar los elementos dentro del contenedor */
+            flex-wrap: wrap; /* Permite que los elementos se acomoden en múltiples filas si es necesario */
+            justify-content: space-around; /* Distribuye el espacio entre los elementos de forma equitativa */
+            width: 100%; /* Ocupa todo el ancho disponible */
+            max-width: 1000px; /* Limita el ancho máximo del contenedor */
+        }
+
+        /* Estilo para cada método de pago individual */
+        .payment-method {
+            width: 30%; /* Cada método de pago ocupa el 30% del ancho disponible */
+            margin: 10px; /* Espaciado entre cada bloque de método de pago */
+            padding: 20px; /* Relleno dentro del bloque */
+            background-color: #fff; /* Fondo blanco */
+            border-radius: 5px; /* Bordes redondeados */
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Sombra sutil alrededor del bloque */
+            text-align: center; /* Centra el texto dentro del bloque */
+        }
+
+        /* Estilo de las imágenes dentro de cada método de pago */
+        .payment-method img {
+            max-width: 250px; /* Ancho máximo de las imágenes */
+            margin-bottom: 10px; /* Espacio debajo de la imagen */
+        }
+
+        /* Estilo del título de la página */
+        h1 {
+            text-align: center; /* Centra el texto */
+            margin-bottom: 20px; /* Espacio debajo del título */
+            color: #333; /* Color del texto en un gris oscuro */
+        }
+
+        /* Efecto al pasar el ratón sobre cada bloque de método de pago */
+        .payment-method:hover {
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Sombra más intensa */
+            transform: translateY(-2px); /* Eleva ligeramente el bloque */
+        }
+
+        /* Estilos para pantallas pequeñas (menos de 768px de ancho) */
+        @media (max-width: 768px) {
+            .payment-method {
+                width: 45%; /* Los bloques ocupan el 45% del ancho disponible */
+            }
+        }
+
+        /* Estilos para pantallas muy pequeñas (menos de 480px de ancho) */
+        @media (max-width: 480px) {
+            .payment-method {
+                width: 90%; /* Los bloques ocupan el 90% del ancho disponible */
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Título principal de la página -->
+    <h1>Metodos De Pago</h1>
+
+    <!-- Contenedor que envuelve todos los métodos de pago -->
+    <div class="container">
+        <!-- Método de pago: Cuenta Bancaria -->
+        <div class="payment-method">
+            <!-- Imagen asociada al método de pago -->
+            <img src="banco union.jpeg" alt="PayU"> <!-- Reemplaza con la URL de la imagen de PayU -->
+            <!-- Título del método de pago -->
+            <h3>Cuenta Bancaria</h3>
+        </div>
+
+        <!-- Método de pago: Tigo Money -->
+        <div class="payment-method">
+            <img src="Tigomoney.jpeg" alt="PayPal"> <!-- Reemplaza con la URL de la imagen de PayPal -->
+            <h3>Numero tigo o QR</h3>
+        </div>
+
+        <!-- Método de pago: QR Yape -->
+        <div class="payment-method">
+            <img src="yape.jpeg" alt="ePayco"> <!-- Reemplaza con la URL de la imagen de ePayco -->
+            <h3>QR Yape</h3>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,295 @@
+/* ==============================
+   IMPORTACIÓN DE FUENTES
+   ============================== */
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* ==============================
+   FUENTES DISPONIBLES PARA USAR
+   font-family: 'Oswald', sans-serif;
+   font-family: 'Poppins', sans-serif;
+   ============================== */
+
+/* ==============================
+   RESETEO DE ESTILOS BÁSICOS
+   ============================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+
+/* ==============================
+   ESTILOS GENERALES DEL BODY
+   ============================== */
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* ==============================
+   CONTENEDOR GENERAL
+   ============================== */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* ==============================
+   ENCABEZADO (HEADER)
+   ============================== */
+.header {
+    background-color: #F5F5F5;
+    padding: 40px 20px;
+    min-height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* CENTRADO DEL TEXTO DEL HEADER */
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 200px;
+    padding: 20px;
+}
+
+.header-txt h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #111111;
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+}
+
+.header-txt p {
+    font-size: 1.2rem;
+    color: #333;
+}
+
+/* ==============================
+   SECCIÓN DE OFERTAS
+   ============================== */
+.ofert {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.ofert-1 {
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    overflow: hidden;
+    background-color: #f9f9f9;
+}
+
+.ofert-img img {
+    width: 100%;
+    height: auto;
+}
+
+.ofert-txt {
+    padding: 15px;
+    text-align: center;
+}
+
+.ofert-txt h3 {
+    font-size: 18px;
+    color: #111111;
+    margin-bottom: 10px;
+}
+
+/* BOTÓN DE INFORMACIÓN / CARRITO */
+.btn-2 {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 16px;
+    background-color: #111111;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+/* ==============================
+   SECCIÓN DE PRODUCTOS POPULARES
+   ============================== */
+.products h2 {
+    text-align: center;
+    font-size: 32px;
+    margin: 40px 0 20px;
+    color: #111111;
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+}
+
+.product-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.product {
+    width: 280px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 0 8px rgba(0,0,0,0.05);
+}
+
+.product img {
+    width: 100%;
+    height: auto;
+}
+
+.product-txt {
+    padding: 15px;
+    text-align: center;
+}
+
+.product-txt h3 {
+    font-size: 18px;
+    color: #111111;
+    margin-bottom: 5px;
+    font-family: 'Oswald', sans-serif;
+}
+
+.product-txt p {
+    font-size: 14px;
+    color: #333;
+}
+
+.precio {
+    font-weight: bold;
+    color: green;
+    margin: 8px 0;
+}
+
+/* ==============================
+   PIE DE PÁGINA (FOOTER)
+   ============================== */
+.footer {
+    padding: 50px 20px;
+    background-color: #111111;
+    color: #fff;
+}
+
+/* CONTENIDO INTERNO DEL FOOTER */
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+/* LINKS Y TEXTOS DENTRO DEL FOOTER */
+.link h3 {
+    font-size: 18px;
+    color: #FFFFFF;
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.link a {
+    font-size: 16px;
+    color: #DCDCDC;
+    display: block;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+/* ==============================
+   CAJA DE COMENTARIOS
+   ============================== */
+.comentarios-box {
+    border: 2px solid #FFFFFF;
+    padding: 20px;
+    background-color: #f9f9f9;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+.comentarios-box h3 {
+    font-size: 24px;
+    color: #111111;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.comentarios-box p {
+    font-size: 16px;
+    color: #111111;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.comentarios-box textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 2px solid #ddd;
+    resize: vertical;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.comentarios-box button {
+    background-color: #111111;
+    color: #FFFFFF;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    display: block;
+    margin: 0 auto;
+}
+
+.comentarios-box button:hover {
+    background-color: #444444;
+}
+
+/* ==============================
+   RESPONSIVE (DISPOSITIVOS MÓVILES)
+   ============================== */
+@media (max-width: 768px) {
+    .ofert, .product-content, .footer-content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .header {
+        padding: 30px 10px;
+        min-height: auto;
+    }
+
+    .header-content {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .header-txt h1 {
+        font-size: 2rem;
+    }
+
+    .product, .ofert-1 {
+        width: 90%;
+    }
+
+    .footer-content {
+        padding: 10px;
+    }
+}

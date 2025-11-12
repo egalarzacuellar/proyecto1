@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* Estilo base para el cuerpo */
+body {
+    font-family: 'Poppins', sans-serif; /* Define la fuente Poppins */
+    background-color: hsl(164, 21%, 86%); /* Color de fondo verde suave */
+    display: flex; /* Usamos Flexbox para centrar los elementos */
+    justify-content: center; /* Centra los elementos horizontalmente */
+    align-items: center; /* Centra los elementos verticalmente */
+    min-height: 100vh; /* Asegura que el cuerpo ocupe toda la altura de la pantalla */
+    margin: 0; /* Elimina el margen por defecto */
+}
+
+/* Contenedor principal */
+.container {
+    border: 5px solid;
+    border-image: linear-gradient(to right, #ff0000, #00ff00, #0000ff) 1 1; /* Borde con un gradiente de colores */
+    border-radius: 10px; /* Bordes redondeados */
+    width: 600px; /* Ancho fijo para el contenedor */
+    height: 600px; /* Alto fijo */
+}
+
+/* Encabezado con logo */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+/* Estilos para el contenedor de botones de radio */
+.radio-button {
+    display: flex;
+    align-items: center;
+}
+
+.radio-button input[type="radio"] {
+    margin-right: 10px;
+}
+
+/* Estilo para el logo */
+.logo {
+    width: 50px;
+    height: auto;
+}
+
+/* Estilo para el área de carga del archivo */
+.upload-area {
+    border: 5px solid;
+    border-color: #ff0000 #00ff00 #0000ff #ff0000; /* Borde multicolor */
+    border-radius: 10px;
+}
+
+/* Estilos para el botón de carga */
+.upload-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.upload-button img {
+    margin-right: 10px;
+    width: 20px;
+    height: 20px;
+}
+
+/* Estilo para los botones */
+.buttons {
+    display: flex;
+    justify-content: space-between;
+}
+
+.button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.regresar {
+    background-color: #6c757d; /* Gris oscuro para el botón Regresar */
+}
+
+/* Estilo para el método de pago */
+.payment-method {
+    margin-bottom: 10px;
+}
+
+.payment-method label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.payment-method select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #10c8ed;
+    border-radius: 4px;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Estilo para la imagen del método de pago */
+#payment-image-container {
+    text-align: center;
+    margin-top: 10px;
+}
+
+#payment-image-container img {
+    max-width: 400px;
+    max-height: 400px;
+}
+
+.logo-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.logo-img {
+    width: 140px;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* Media Queries para pantallas medianas (hasta 768px de ancho) */
+@media (max-width: 768px) {
+    .container {
+        width: 90%; /* El contenedor ocupa el 90% del ancho en pantallas medianas */
+    }
+
+    .button {
+        width: 100%; /* Los botones ocupan el 100% del ancho */
+        margin-top: 10px; /* Espaciado superior entre los botones */
+    }
+}
+
+/* Media Queries para pantallas pequeñas (hasta 480px de ancho) */
+@media (max-width: 480px) {
+    .container {
+        width: 100%; /* El contenedor ocupa el 100% del ancho en pantallas más pequeñas */
+        height: auto; /* La altura se ajusta automáticamente */
+    }
+
+    h2, .button {
+        font-size: 16px; /* Ajusta el tamaño de la fuente para móviles */
+    }
+
+    .upload-area {
+        padding: 20px; /* Relleno adicional en áreas pequeñas */
+    }
+}

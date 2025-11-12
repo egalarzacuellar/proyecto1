@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8"> <!-- Establece la codificación de caracteres para español -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Vista adaptable para dispositivos móviles -->
+    <title>Proyectos Socioproductivos</title> <!-- Título que se muestra en la pestaña del navegador -->
+    <link rel="stylesheet" href="psp.css"> <!-- Enlace al archivo de estilos CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- =========================
+         ENCABEZADO PRINCIPAL
+         ========================= -->
+    <header class="header">
+        <div class="header-background">
+            <div class="header-pattern"></div>
+        </div>
+        <div class="header-content">
+            <div class="header-txt">
+                <div class="header-icon">
+                    <img src="../images/logoR.E.png" alt="Logo" class="header-logo">
+                </div>
+                <h1>PROYECTOS SOCIOPRODUCTIVOS</h1> <!-- Título principal -->
+                <p>PSP - Propuestas prácticas para el aula</p> <!-- Subtítulo descriptivo -->
+            </div>
+        </div>
+    </header>
+
+    <!-- =========================
+         BOTÓN DE SALIR
+         ========================= -->
+    <section class="container">
+        <div class="nav-section">
+            <a href="../index.html" class="btn-circular">
+                <i class="fas fa-arrow-left"></i>
+                Salir
+            </a>
+        </div>
+    </section>
+
+    <!-- =========================
+         TÍTULOS DE SECCIÓN
+         ========================= -->
+    <section class="welcome-section">
+        <div class="container">
+            <div class="welcome-content">
+                <h2>Bienvenido</h2> <!-- Mensaje de bienvenida -->
+                <h3>Proyectos Socioproductivos (PSP)</h3> <!-- Subtítulo de sección -->
+                <div class="welcome-decoration"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================
+         GALERÍA DE DOCUMENTOS PDF
+         ========================= -->
+    <section class="books-section">
+        <div class="container">
+            <div id="book-list">
+                <!-- Documento 1 -->
+                <div class="book-card">
+                    <div class="book-header">
+                        <div class="book-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <h4>Android Manual</h4>
+                    </div>
+                    <div class="book-content">
+                        <iframe src="android.pdf" title="Android: Manual Práctico Para Todos los Niveles"></iframe>
+                    </div>
+                    <div class="book-footer">
+                        <span class="book-level">Todos los Niveles</span>
+                    </div>
+                </div>
+                <!-- Documento 2 -->
+                <div class="book-card">
+                    <div class="book-header">
+                        <div class="book-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h4>C# 9 Desarrollo</h4>
+                    </div>
+                    <div class="book-content">
+                        <iframe src="csharp.pdf" title="C# 9 - Desarrolle Aplicaciones Windows con Visual Studio 2019"></iframe>
+                    </div>
+                    <div class="book-footer">
+                        <span class="book-level">Visual Studio 2019</span>
+                    </div>
+                </div>
+                <!-- Documento 3 -->
+                <div class="book-card">
+                    <div class="book-header">
+                        <div class="book-icon">
+                            <i class="fab fa-php"></i>
+                        </div>
+                        <h4>Fundamentos PHP</h4>
+                    </div>
+                    <div class="book-content">
+                        <iframe src="php.pdf" title="Fundamentos de Programación Php"></iframe>
+                    </div>
+                    <div class="book-footer">
+                        <span class="book-level">Programación Web</span>
+                    </div>
+                </div>
+                <!-- Documento 4 -->
+                <div class="book-card">
+                    <div class="book-header">
+                        <div class="book-icon">
+                            <i class="fab fa-java"></i>
+                        </div>
+                        <h4>Curso Java</h4>
+                    </div>
+                    <div class="book-content">
+                        <iframe src="java.pdf" title="Curso de Programación Java"></iframe>
+                    </div>
+                    <div class="book-footer">
+                        <span class="book-level">Programación Orientada a Objetos</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================
+         PIE DE PÁGINA (FOOTER)
+         ========================= -->
+    <footer class="footer">
+        <div class="footer-background">
+            <div class="footer-pattern"></div>
+        </div>
+        <section class="footer-content container">
+            <!-- Enlace a textos de aprendizaje del Ministerio -->
+            <div class="footer-section">
+                <div class="section-header">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Textos de aprendizajes 2025 MINEDU</h3>
+                </div>
+                <div class="section-content">
+                    <a href="https://red.minedu.gob.bo/textosAprendizajeSecundaria" target="_blank" class="footer-link">
+                        <i class="fas fa-external-link-alt"></i>
+                        Inicial primaria y secundaria
+                    </a>
+                    <div class="footer-image">
+                        <img src="../images/textos prendi.jpg" alt="Textos de aprendizaje MINEDU">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Caja de comentarios -->
+            <div class="footer-section comentarios-box">
+                <div class="section-header">
+                    <i class="fas fa-comments"></i>
+                    <h3>¿Qué podemos mejorar?</h3>
+                </div>
+                <div class="section-content">
+                    <p>Nos gustaría saber tu opinión sobre nuestra página. ¿Hay algo que crees que se podría mejorar? Déjanos tu comentario:</p>
+                    <!-- Formulario de comentarios -->
+                    <form action="#" method="post" class="comment-form">
+                        <div class="form-group">
+                            <textarea name="comentario" placeholder="Escribe tu comentario aquí..." rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">
+                            <i class="fas fa-paper-plane"></i>
+                            Enviar comentario
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </footer>
+
+</body>
+</html>

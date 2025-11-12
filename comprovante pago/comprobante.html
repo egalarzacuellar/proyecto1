@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Subir Comprobante</title> <!-- Título de la página -->
+    <link rel="stylesheet" href="comprobante.css"> <!-- Enlace al archivo CSS -->
+</head>
+<body>
+    <!-- Contenedor principal -->
+    <div class="container">
+        <!-- Encabezado con logo -->
+        <div class="header">
+            <a href="#" class="logo-link">
+  <img src="../images/logo.png" alt="Rincon del Educador" class="logo-img">
+</a>
+ <!-- Logo en el encabezado -->
+        </div>
+
+        <!-- Sección para seleccionar el método de pago -->
+        <div class="payment-method">
+            <label for="payment-method">Metodo de Pago:</label>
+            <select id="payment-method">
+                <option value="qr">QR YAPE</option>
+                <option value="tigo-money">Tigo Money</option>
+                <option value="cuenta">Número de Cuenta</option>
+            </select>
+            <div id="payment-image-container">
+                <!-- Imagen del método de pago seleccionada se mostrará aquí -->
+            </div>
+        </div>
+
+        <!-- Área de carga de archivo -->
+        <div class="upload-area">
+            <input type="file" id="file-upload" accept="image/*"> <!-- Permite cargar imágenes -->
+            <label for="file-upload" class="upload-button">Adjuntar tu comprobante</label>
+        </div>
+
+        <!-- Botones para regresar o subir comprobante -->
+        <div class="buttons">
+            <button class="button regresar">Regresar</button>
+            <button class="button subir">Subir comprobante</button>
+        </div>
+    </div>
+
+    <script src="comprobante.js"></script> <!-- Enlace al archivo JavaScript -->
+</body>
+</html>

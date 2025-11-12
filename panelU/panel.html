@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Administración - Tienda de Productos</title>
+    <link rel="stylesheet" href="panel.css">
+    <!-- Incluir SweetAlert2 desde CDN -->
+     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <!-- Barra de navegación lateral -->
+    <aside>
+        <nav>
+            <ul>
+                <!-- Enlaces de navegación -->
+                 <li><a href="#categ-form">Agregar Categoria</a></li>
+                <li><a href="#categ-list">Lista de Categoria</a></li>
+                <li><a href="#product-form">Agregar Material Digital</a></li>
+                <li><a href="#product-list">Lista de Material Digital</a></li>
+                <li><a href="#client-form">Agregar Cliente</a></li>
+                <li><a href="#client-list">Lista de Clientes</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <main>
+        <!-- Título del panel -->
+        <header>
+            <h1>PANEL DE ADMIN</h1>
+            <img src="../images/logo.png" alt="Logo" id="logo">
+        </header>
+  <!-- Formulario para agregar CATEGORIA -->
+        <section id="categ-form">
+            <h2>Agregar Nueva Categoria</h2>
+            <form id="categoria-form">
+                <label for="Name">Nombre de la Categoria:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="Descripcion">Descripcion</label>
+                <input type="text" id="descripcion" name="descripcion" required min="0" step="0.01" placeholder="Descripcion">
+
+                <button type="submit">Agregar Categoria</button>
+            </form>
+            <button id="saveProductChanges" style="display:none;">Guardar Cambios</button> <!-- Guardar cambios -->
+        </section>
+  <!-- Listado de categoria -->
+        <section id="categ-list">
+            <h2>Categoria</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nr</th>
+                        <th>Nombre</th>
+                         <th>Descripcion</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="tablaCategorias">
+                    <!-- Los productos se agregarán aquí dinámicamente -->
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Formulario para agregar productos -->
+        <section id="product-form">
+            <h2>Agregar Nuevo Material Digital</h2>
+
+    <form id="material-form"  enctype="multipart/form-data">
+        <label for="titulo">Título:</label>
+        <input type="text" id="titulo" name="titulo" required><br><br>
+
+        <label for="descripcion">Descripción:</label>
+        <textarea id="descripcion" name="descripcion" rows="4" cols="50"></textarea>
+
+        <label for="formato">Formato:</label>
+        <input type="text" id="formato" name="formato"><br><br>
+
+        <label for="archivo">Archivo Digital:</label>
+        <input type="file" id="archivo" name="archivo" accept=".pdf,.doc,.docx,.ppt,.pptx,.mp4,.mp3" required><br><br>
+
+        <label for="imagen">Imagen (Portada o Miniatura):</label>
+        <input type="file" id="imagen" name="imagen" accept="image/*"><br>
+        <img id="preview" src="#" alt="Vista previa de imagen" style="display:none;"><br><br>
+
+        <label for="precio">Precio:</label>
+        <input type="number" id="precio" name="precio" min="0" step="0.01" required><br><br>
+
+        <label for="fecha_publicacion">Fecha de Publicación:</label>
+        <input type="date" id="fecha_publicacion" name="fecha_publicacion"><br><br>
+
+        <label for="id_categoria">ID Categoría:</label>
+       <select id="id_categoria" name="id_categoria" required>
+    <option value="">Seleccione una categoría</option>
+</select><br><br>
+
+        
+     <label for="id_popular">Producto Podular:</label>
+       <select id="id_Popular" name="id_Popular" required>
+    <option value="">Seleccione una Opcion</option>
+    <option value="">Si</option>
+    <option value="">No</option>
+</select><br><br>
+
+    </form>
+            <button id="" >Guardar Cambios</button> <!-- Guardar cambios -->
+        </section>
+
+        <!-- Material Digital -->
+        <section id="product-list">
+            <h2>Material Digital Disponibles</h2>
+           <table border="1" cellpadding="8" cellspacing="0">
+   <thead>
+        <tr>
+            <th>Nro</th>
+            <th>Nombre</th>
+            <th>Descripción</th>
+            <th>Formato</th>
+            <th>Precio en Bs.</th>
+            <th>Fecha de Publicación</th>
+            <th>Categoría</th> <!-- Nueva columna -->
+            <th>Imagen</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+     <tbody id="tablaMateriales"></tbody>
+      
+    </tbody>
+</table>
+        </section>
+
+        <!-- Formulario para agregar clientes -->
+        <section id="client-form">
+            <h2>Agregar Nuevo Cliente</h2>
+            <form id="addClientForm">
+                <label for="clientName">Nombre del Cliente:</label>
+                <input type="text" id="clientName" name="clientName" required>
+
+                <label for="clientEmail">Correo del Cliente:</label>
+                <input type="email" id="clientEmail" name="clientEmail" required>
+
+               <label for="clientRole">Rol del Cliente:</label>
+<select id="clientRole" name="clientRole" required>
+    <option value="">-- Selecciona un rol --</option>
+    <option value="admin">Administrador</option>
+    <option value="usuario">Usuario</option>
+    <option value="invitado">Invitado</option>
+</select>
+
+
+                <button type="submit">Agregar Cliente</button>
+            </form>
+            <button id="saveClientChanges" style="display:none;">Guardar Cambios</button> <!-- Guardar cambios -->
+        </section>
+
+        <!-- Listado de clientes -->
+        <section id="client-list">
+            <h2>Clientes Registrados</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Correo</th>
+                        <th>Rol</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="clientTableBody">
+                    <!-- Los clientes se agregarán aquí dinámicamente -->
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="panel.js"></script>
+    <script src="ajax.js"></script>
+    <script>
+        // Mostrar previsualización de la imagen seleccionada
+        document.getElementById("imagen").addEventListener("change", function(event) {
+            const file = event.target.files[0];
+            const preview = document.getElementById("preview");
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    preview.src = e.target.result;
+                    preview.style.display = "block";
+                };
+                reader.readAsDataURL(file);
+            } else {
+                preview.src = "#";
+                preview.style.display = "none";
+            }
+        });
+    </script>
+</body>
+</html>
